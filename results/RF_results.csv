@@ -1,0 +1,16 @@
+
+classification_report
+
+              precision    recall  f1-score   support
+
+           0       1.00      0.60      0.75        10
+           1       0.73      1.00      0.85        11
+
+    accuracy                           0.81        21
+   macro avg       0.87      0.80      0.80        21
+weighted avg       0.86      0.81      0.80        21
+
+
+roc_auc_score
+
+0.8

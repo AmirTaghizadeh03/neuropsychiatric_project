@@ -1,0 +1,8 @@
+
+RF Cross Validation
+
+0.7946464646464647
+
+LR Cross Validation
+
+0.9509090909090909

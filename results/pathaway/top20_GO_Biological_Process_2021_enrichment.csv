@@ -1,0 +1,51 @@
+Term,Adjusted P-value,Overlap,P-value,Combined Score
+regulation of transcription from RNA polymerase II promoter in response to stress (GO:0043618),0.0002698015,9/87,1.762256e-07,190.3129
+regulation of transcription from RNA polymerase II promoter in response to hypoxia (GO:0061418),0.0005224943,8/75,6.82553e-07,178.9313
+regulation of cellular ketone metabolic process (GO:0010565),0.001117675,7/64,2.920118e-06,164.3957
+pre-replicative complex assembly (GO:0036388),0.001117675,7/64,2.920118e-06,164.3957
+NIK/NF-kappaB signaling (GO:0038061),0.002193466,7/74,7.792213e-06,129.0221
+protein-DNA complex assembly (GO:0065004),0.002193466,9/143,1.146161e-05,80.80908
+positive regulation of sprouting angiogenesis (GO:1903672),0.002193466,4/15,1.099554e-05,430.2871
+regulation of cellular amine metabolic process (GO:0033238),0.002193466,6/51,9.94411e-06,160.5687
+regulation of cellular amino acid metabolic process (GO:0006521),0.002367783,6/54,1.391904e-05,146.1163
+regulation of G2/M transition of mitotic cell cycle (GO:0010389),0.002441692,9/149,1.594835e-05,75.07695
+"Wnt signaling pathway, planar cell polarity pathway (GO:0060071)",0.002491451,7/85,1.952803e-05,102.1133
+negative regulation of cell cycle G2/M phase transition (GO:1902750),0.002491451,6/57,1.908843e-05,133.6168
+SCF-dependent proteasomal ubiquitin-dependent protein catabolic process (GO:0031146),0.002692624,7/89,2.638103e-05,94.41869
+regulation of establishment of planar polarity (GO:0090175),0.002692624,7/88,2.450617e-05,96.2576
+regulation of mRNA catabolic process (GO:0061013),0.002692624,8/122,2.637592e-05,77.90726
+non-canonical Wnt signaling pathway (GO:0035567),0.002745531,8/124,2.966095e-05,75.70393
+regulation of stem cell differentiation (GO:2000736),0.002745531,7/91,3.048597e-05,90.89706
+cytokine-mediated signaling pathway (GO:0019221),0.003352345,18/621,3.94136e-05,32.84175
+negative regulation of G2/M transition of mitotic cell cycle (GO:0010972),0.003402182,6/66,4.444392e-05,104.6932
+cellular response to hypoxia (GO:0071456),0.003402182,8/131,4.398142e-05,68.67346
+proteasomal ubiquitin-independent protein catabolic process (GO:0010499),0.004072244,4/22,5.585704e-05,225.4432
+regulation of hematopoietic stem cell differentiation (GO:1902036),0.004682564,6/71,6.728701e-05,92.61693
+positive regulation of phospholipase activity (GO:0010518),0.005097663,4/24,7.991111e-05,195.4591
+"antigen processing and presentation of exogenous peptide antigen via MHC class I, TAP-dependent (GO:0002479)",0.005097663,6/73,7.869832e-05,88.37806
+regulation of mRNA stability (GO:0043488),0.00557106,8/146,9.460977e-05,56.49213
+regulation of hematopoietic progenitor cell differentiation (GO:1901532),0.00557106,6/75,9.160097e-05,84.42912
+regulation of mitotic cell cycle phase transition (GO:1901990),0.005576243,9/188,9.834002e-05,48.95224
+antigen processing and presentation of exogenous peptide antigen via MHC class I (GO:0042590),0.006236352,6/78,0.0001140548,78.99144
+positive regulation of Wnt signaling pathway (GO:0030177),0.006918996,8/153,0.0001310587,51.8555
+positive regulation of angiogenesis (GO:0045766),0.007080872,7/116,0.0001431303,59.5554
+cellular response to interleukin-1 (GO:0071347),0.007080872,8/155,0.0001433749,50.63094
+positive regulation of phosphatidylinositol 3-kinase activity (GO:0043552),0.007145707,4/28,0.0001493551,152.0545
+anaphase-promoting complex-dependent catabolic process (GO:0031145),0.007979102,6/84,0.0001719859,69.59527
+MAPK cascade (GO:0000165),0.008712778,11/303,0.0001991817,34.04251
+positive regulation of lipid kinase activity (GO:0090218),0.008712778,4/30,0.0001968842,135.9421
+negative regulation of canonical Wnt signaling pathway (GO:0090090),0.009363049,8/165,0.0002201631,45.08562
+negative regulation of mitotic cell cycle phase transition (GO:1901991),0.01054357,6/92,0.0002829049,59.47291
+cellular response to cytokine stimulus (GO:0071345),0.01054357,14/482,0.0002846067,26.09258
+positive regulation of canonical Wnt signaling pathway (GO:0090263),0.01054357,7/130,0.0002892422,48.54768
+regulation of primary metabolic process (GO:0080090),0.01054357,7/130,0.0002892422,48.54768
+regulation of sprouting angiogenesis (GO:1903670),0.01054357,4/33,0.0002873436,116.4614
+DNA-dependent DNA replication (GO:0006261),0.01054357,7/129,0.0002759097,49.23158
+interleukin-1-mediated signaling pathway (GO:0070498),0.01131816,6/94,0.0003178843,57.28616
+regulation of cell cycle phase transition (GO:1901987),0.01171213,6/95,0.0003365994,56.23731
+regulation of phosphatidylinositol 3-kinase activity (GO:0043551),0.01232035,4/35,0.0003621264,105.8467
+positive regulation of endothelial cell chemotaxis (GO:2001028),0.01240717,3/15,0.0003808862,202.9043
+regulation of phospholipase C activity (GO:1900274),0.01240717,3/15,0.0003808862,202.9043
+protein modification by small protein removal (GO:0070646),0.01255968,10/276,0.0003937717,31.12796
+cellular protein modification process (GO:0006464),0.01371879,22/1025,0.0004390731,18.42921
+negative regulation of Wnt signaling pathway (GO:0030178),0.01796379,8/191,0.0005866685,34.13303
